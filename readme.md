@@ -68,7 +68,7 @@ wait patiently while VRAM suffers
 
 If running locally:
 
-python train_dm.py
+python model_tuning.py
 
 
 Notes / Things I noticed
