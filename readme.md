@@ -38,7 +38,7 @@ You carefully step between scattered gold coins while the dragon snores softly.
 For a moment it seems like you've succeeded...
 until its glowing eye slowly opens.
 
-Results vary a lot because the dataset is tiny and mostly nonsense 😅
+Results vary a lot because the dataset is tiny and mostly nonsense 
 
 Why TinyLlama?
 
@@ -70,7 +70,6 @@ If running locally:
 
 python train_dm.py
 
-(assuming you renamed the script to train_dm.py)
 
 Notes / Things I noticed
 4-bit loading helps a lot with memory
