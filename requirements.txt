@@ -1,0 +1,15 @@
+# probably works best on Python 3.10/3.11
+# tested in Colab mostly
+
+torch
+transformers
+accelerate
+datasets
+peft
+bitsandbytes
+
+# optional but useful sometimes
+sentencepiece
+
+# I added this later because tokenizer stuff broke once
+protobuf
